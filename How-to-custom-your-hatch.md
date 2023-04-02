@@ -14,7 +14,7 @@
 
 # change CSharp:
 
-## 1.code [here](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/Source/Source/GTM_Comp.cs) at:
+## 1.edit code [here](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/Source/Source/GTM_Comp.cs) at:
 
 ```
 // To do: Add your unusual-sized makelist here
