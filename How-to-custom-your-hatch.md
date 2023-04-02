@@ -16,10 +16,8 @@ input this in your mod/Patches. Finish!
 
 ## code [here](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/Source/Source/GTM_Comp.cs) at:
 
-'''
-    // To do: Add your unusual-sized makelist here
-    // Example:
-    // if (!UsualSize && this.parent.def.size.x > 4 && this.parent.def.size.z > 6)
-    //     thing = GenSpawn.Spawn(ThingMaker.MakeThing(ThingDef.Named("GTM_Hatch_unusualHuge"), thatstuff), loc, map, 0);
-    // End to do
-'''
+'// To do: Add your unusual-sized makelist here'
+'// Example:'
+'// if (!UsualSize && this.parent.def.size.x > 4 && this.parent.def.size.z > 6)'
+'//     thing = GenSpawn.Spawn(ThingMaker.MakeThing(ThingDef.Named("GTM_Hatch_unusualHuge"), thatstuff), loc, map, 0);'
+'// End to do'
