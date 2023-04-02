@@ -2,9 +2,9 @@
 
 ## 1.Add a patch to your turret:
 
- [How to add patch](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/1.4/Patches/RedSun.xml)
+###  [How to add patch](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/1.4/Patches/RedSun.xml)
 
-input this in your mod/Patches. Finish!
+### input this in your mod/Patches. Finish!
 
 # custom all of hatch:
 
@@ -14,7 +14,7 @@ input this in your mod/Patches. Finish!
 
 # change CSharp:
 
-## code [here](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/Source/Source/GTM_Comp.cs) at:
+## 1.code [here](https://github.com/Sam-ie/Ground-Turret-Mod/blob/main/Source/Source/GTM_Comp.cs) at:
 
 ```
 // To do: Add your unusual-sized makelist here
@@ -23,3 +23,5 @@ input this in your mod/Patches. Finish!
 //     thing = GenSpawn.Spawn(ThingMaker.MakeThing(ThingDef.Named("GTM_Hatch_unusualHuge"), thatstuff), loc, map, 0);
 // End to do
 ```
+
+## then the same as custom all of hatch.
