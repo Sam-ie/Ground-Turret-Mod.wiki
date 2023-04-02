@@ -1,11 +1,11 @@
 # custom your own patch for your turret:
 ## add patch:
-<code>
+'''
 <?xml version="1.0" encoding="UTF-8"?>
 <Patch>
   
   <Operation Class="PatchOperationFindMod">
-	<mods>
+        <mods>
 		<li>Ground Turret Mod</li>
 	</mods>
 	<match Class="PatchOperationSequence">
@@ -33,5 +33,5 @@
   </Operation>
 
 </Patch>
-</code>
+'''
 
